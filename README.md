@@ -9,6 +9,11 @@ AWS のインフラエンジニアを目指しています。設計して Terraf
 
 **[aws-infra](https://github.com/576657922/aws-infra)**：CloudFront（VPC オリジン）+ ECS Fargate + RDS を Terraform と GitHub Actions（OIDC）で構築し、AWS FIS で障害試験を実施。RDS フェイルオーバー時に全面停止（77 秒）が起きることを見つけて修正し、再試験で `/health` の失敗を 0 件にしました。基本設計書・パラメータシート・試験成績書も同梱しています。
 
+### 技術記事（Zenn）
+
+- [RDS のフェイルオーバーで、DB を見ないはずの /health まで落ちた話](https://zenn.dev/chinn/articles/c3f478f4012830)
+- [Reachability Analyzer で宛先を IGW にしたら、NAT 経由の経路まで「到達不可」になった](https://zenn.dev/chinn/articles/7093eba544470a)
+
 ### よく使う技術
 
 AWS（ECS / RDS / CloudFront / WAF / CloudWatch / FIS / Organizations）・Terraform・GitHub Actions・Docker・Python・k6
