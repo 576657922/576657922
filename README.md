@@ -1,3 +1,18 @@
+## こんにちは、陳方方です 👋
+
+AWS のインフラエンジニアを目指しています。設計して Terraform で作り、障害を入れて測り、直すところまでやるのが好きです。日本語（JLPT N2）・中国語。
+
+<a href="https://www.credly.com/badges/5e000d49-0547-4cb8-b280-6de13eb6d2a7"><img src="https://images.credly.com/images/53acdae5-d69f-4dda-b650-d02ed7a50dd7/linkedin_thumb_image.png" width="120" alt="AWS Certified Security – Specialty" title="AWS Certified Security – Specialty"></a>
+<a href="https://www.credly.com/badges/be6efe30-e12e-465c-a708-a1c324f1becd"><img src="https://images.credly.com/images/2d84e428-9078-49b6-a804-13c15383d0de/linkedin_thumb_image.png" width="120" alt="AWS Certified Solutions Architect – Professional" title="AWS Certified Solutions Architect – Professional"></a>
+
+### ポートフォリオ
+
+**[aws-infra](https://github.com/576657922/aws-infra)**：CloudFront（VPC オリジン）+ ECS Fargate + RDS を Terraform と GitHub Actions（OIDC）で構築し、AWS FIS で障害試験を実施。RDS フェイルオーバー時に全面停止（77 秒）が起きることを見つけて修正し、再試験で `/health` の失敗を 0 件にしました。基本設計書・パラメータシート・試験成績書も同梱しています。
+
+### よく使う技術
+
+AWS（ECS / RDS / CloudFront / WAF / CloudWatch / FIS / Organizations）・Terraform・GitHub Actions・Docker・Python・k6
+
 ### オープンソースへの貢献
 
 マージされたプルリクエスト
