@@ -2,8 +2,8 @@
 
 AWS のインフラエンジニアを目指しています。設計して Terraform で作り、障害を入れて測り、直すところまでやるのが好きです。日本語（JLPT N2）・中国語。
 
-<a href="https://www.credly.com/badges/5e000d49-0547-4cb8-b280-6de13eb6d2a7"><img src="https://images.credly.com/images/53acdae5-d69f-4dda-b650-d02ed7a50dd7/linkedin_thumb_image.png" width="120" alt="AWS Certified Security – Specialty" title="AWS Certified Security – Specialty"></a>
 <a href="https://www.credly.com/badges/be6efe30-e12e-465c-a708-a1c324f1becd"><img src="https://images.credly.com/images/2d84e428-9078-49b6-a804-13c15383d0de/linkedin_thumb_image.png" width="120" alt="AWS Certified Solutions Architect – Professional" title="AWS Certified Solutions Architect – Professional"></a>
+<a href="https://www.credly.com/badges/5e000d49-0547-4cb8-b280-6de13eb6d2a7"><img src="https://images.credly.com/images/53acdae5-d69f-4dda-b650-d02ed7a50dd7/linkedin_thumb_image.png" width="120" alt="AWS Certified Security – Specialty" title="AWS Certified Security – Specialty"></a>
 
 ### ポートフォリオ
 
